@@ -14,7 +14,7 @@ general.
 
 - `cases.jsonl`: 138 casos, uno por línea.
 - `eval.py`: script para pasar el examen a un modelo (solo biblioteca estándar).
-- `LICENSE` (MIT) para el código y `LICENSE-DATOS` (CC BY 4.0) para los datos.
+- `LICENSE` (MIT) para el código y `LICENSE-DATOS` (CC BY-NC 4.0) para los datos.
 
 ### Campos de cada caso
 
@@ -73,4 +73,4 @@ total y por tipo, y aciertos de CVE en los 12 casos `cve`.
 ## Licencia
 
 - Código: MIT (`LICENSE`).
-- Datos: CC BY 4.0 (`LICENSE-DATOS`).
+- Datos: CC BY-NC 4.0 (`LICENSE-DATOS`).
